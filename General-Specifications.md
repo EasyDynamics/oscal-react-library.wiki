@@ -28,7 +28,7 @@ When _Increase Indent_ button is selected and the new parent has other children,
 - if the new parent has other children, the item being moved becomes the _last_ child.
 NOTE: All content within the item is moved, including any children the moved item has.
 
-## In the UI:**
+**In the UI:**
 - after the OSCAL is updated above, the list is updated, such that the vertical position of the list does not appear to change
 - the item now appears as a child to its former sibling.
 - if the former sibling (new parent) already has other children, this becomes the _last_ child.
