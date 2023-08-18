@@ -42,7 +42,7 @@ BEFORE
 - root item #1
   - child item #1.1
     - grandchild item #1.1.1
-- root item #2
+- root item #2                <== Increasing Indent
   - child item #2.1
   - child item #2.2
     - grandchild item #2.2.1
@@ -93,7 +93,7 @@ BEFORE
 - root item #1
 - root item #2
   - child item #2.1
-  - child item #2.2
+  - child item #2.2           <== Decreasing Indent
     - grandchild item #2.2.1
     - grandchild item #2.2.2
   - child item #2.3
