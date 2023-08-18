@@ -13,9 +13,9 @@ The following states apply to any indented list of _like_ items.
 |    **STATE**    | **Decrease<br>Indent<br>Active?** |                           **Decrease<br>Indent<br>Behavior**                           | **Increase<br>Indent<br>Active?** |             **Increase<br>Indent<br>Behavior**             |
 |--------|:---------------------------------:|:----------------------------------------------------------------:|:---------------------------------:|:------------------------------------:|
 | **[R1]** First item at the root of a list |                 No                |                                N/A                               |                 No                |                  N/A                 |
-| **[R+]** Subsequent item at the root of a list |                 No                |                                N/A                               |                Yes                | Becomes a child of the item above it<br>If the item above already has children<br>this item becomes the last child.<br><br>_See below for details_ |
+| **[R+]** Subsequent item at the root of a list |                 No                |                                N/A                               |                Yes                | Becomes a child of the item above it.<br>If the item above already has children<br>this item becomes the last child.<br><br>_See below for details_ |
 | **[C1]** First child of another item |                Yes                | Becomes a sibling of its parent.<br><br>_See below for details_  |                 No                |                  N/A                 |
-| **[C+]** Subsequent item of another child |                Yes                | Becomes a sibling of its parent. <br><br>_See below for details_ |                Yes                | Becomes a child of the item above it<br>If the item above already has children<br>this item becomes the last child.<br><br>_See below for details_ |
+| **[C+]** Subsequent item of another child |                Yes                | Becomes a sibling of its parent. <br><br>_See below for details_ |                Yes                | Becomes a child of the item above it.<br>If the item above already has children<br>this item becomes the last child.<br><br>_See below for details_ |
 
 ---
 
